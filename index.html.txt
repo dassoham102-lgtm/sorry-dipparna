@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sorry Dipparna ❤️</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family: Arial;
+text-align:center;
+height:100vh;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+overflow:hidden;
+color:white;
+}
+
+h1{
+margin-top:120px;
+font-size:50px;
+}
+
+p{
+font-size:24px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+margin-top:20px;
+}
+
+.heart{
+position:absolute;
+color:red;
+font-size:24px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-1000px);}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>I'm Sorry Dipparna 💔</h1>
+
+<p>
+From Soham ❤️ <br><br>
+You are my best friend and very important to me.<br>
+I never wanted to hurt you.<br>
+Please forgive me. 💖
+</p>
+
+<button onclick="alert('Thank you Dipparna ❤️')">
+Click if you forgive me
+</button>
+
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
